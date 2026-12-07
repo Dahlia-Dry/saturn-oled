@@ -30,6 +30,9 @@ fp-info-cache
 *.net
 *.xml
 
+#Libraries
+fp-lib-table
+
 # ---------- PlatformIO ----------
 .pio/
 .pioenvs/
@@ -43,6 +46,7 @@ fp-info-cache
 .DS_Store
 Thumbs.db
 *.swp
+
 
 # secret
 firmware/proposal

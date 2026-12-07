@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "captouch_pads") (type "KiCad") (uri "/Users/dahlia/Projects/PCB_Design/kicad_libraries/captouch_pads.pretty") (options "") (descr ""))
-)
