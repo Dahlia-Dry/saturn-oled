@@ -33,6 +33,9 @@ fp-info-cache
 #Libraries
 fp-lib-table
 
+# Fab
+jlcpcb/
+
 # ---------- PlatformIO ----------
 .pio/
 .pioenvs/
