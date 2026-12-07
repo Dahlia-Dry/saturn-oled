@@ -1,0 +1,4 @@
+(version 1)
+(rule "USB-C fine pitch"
+  (condition "A.memberOfFootprint('J2') || B.memberOfFootprint('J2')")
+  (constraint clearance (min 0.15mm)))
